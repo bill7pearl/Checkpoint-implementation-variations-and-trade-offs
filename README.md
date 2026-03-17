@@ -1,0 +1,1 @@
+# Checkpoint-implementation-variations-and-trade-offs
